@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <math.h> // Required for fmod()
 
+//Simple Calculator Program
 int main() {
     char operator;
     double num1, num2, result;
